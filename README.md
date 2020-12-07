@@ -4,7 +4,7 @@ height="100px"
 width="100px"
 src="https://camo.githubusercontent.com/4b028e8e841f57ee96b472fa88ea7ed66ddd3720/687474703a2f2f692e696d6775722e636f6d2f65597779386c632e706e67"
 ></img>
-<h1>Token Generator</h1><br>
+<h1>Token Generator and Checker</h1><br>
 </div>
 Syntax:  
 
@@ -30,6 +30,13 @@ Syntax:
 [redacted]  
 [redacted]  
 ## How To use
+```
+pip install requests
+OR
+pip3 install requests
+```
+
+
 Once runned the program you just need to insert the amount of loops you want, 1 loop = 5 tokens  
 Token Type:  
 - First - completely random
