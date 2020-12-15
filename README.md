@@ -31,8 +31,8 @@ Syntax:
 [redacted]  
 ## How To use
 ```
-pip3 install -r requirement.txt
-python3 generator.py
+pip install -r requirements.txt OR pip3 install -r requirement.txt
+python generator.py OR python3 generator.py
 ```
 
 Once runned the program you just need to insert the amount of loops you want, 1 loop = 5 tokens  
