@@ -18,27 +18,11 @@ Syntax:
 [redacted]  
 [redacted]  
 [redacted]  
-[redacted]  
-[redacted]  
-[redacted]  
-[redacted]  
-[redacted]  
-[redacted]  
-[redacted]  
-[redacted]  
 ## How To use
 ```
 pip install -r requirements.txt OR pip3 install -r requirement.txt
 python generator.py OR python3 generator.py
 ```
 
-Once runned the program you just need to insert the amount of loops you want, 1 loop = 5 tokens  
-Token Type:  
-- First - completely random
-- Second - Starts with MT
-- Third - Starts with MD
-- Fourth - Starts with NT  
-This because MT, NT and MD tokens are the most common, this will have a major chance of getting working tokens.
-
 ## Screenshot:  <br>
-<img src="https://i.imgur.com/U9e1Oat.png"></img><br>
+<img src="https://i.imgur.com/jObazLm.png"></img><br>
