@@ -23,7 +23,7 @@ src="https://camo.githubusercontent.com/4b028e8e841f57ee96b472fa88ea7ed66ddd3720
 [redacted]  
 
 ## How To use
-```
+```bash
 pip install -r requirements.txt OR pip3 install -r requirement.txt
 python generator.py OR python3 generator.py
 ```
